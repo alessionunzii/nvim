@@ -9,6 +9,7 @@ vim.g.background = "dark"
 vim.opt.number = true
 vim.opt.relativenumber = false
 vim.opt.swapfile = false
+vim.opt.fsync = false
 
 vim.keymap.set('n', '<C-n>', '<C-w>v', { desc = 'Split window vertically' })
 vim.keymap.set('v', '<C-c>', '"+y', { desc = 'Copy to system clipboard' })
